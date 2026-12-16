@@ -1,5 +1,3 @@
-**English** | [Русский](README.md)
-
 # freeCADelka Security
 
 Reusable policies, local verification and GitHub administration tools, with a deterministic prototype of

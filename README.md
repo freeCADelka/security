@@ -1,24 +1,18 @@
-[English](README.en.md) | **Русский**
-
 # freeCADelka Security
 
-Политики, повторяемая настройка GitHub и **детерминированный прототип** freeCADelka AI Auditor.
-LLM-анализ не подключён, платных API нет. Аудитор не исполняет проверяемый код и не даёт
-окончательного инженерного заключения. Результат — структурированный JSON со ссылками на строки,
-правилами и необходимостью ручной проверки, без вывода секретов.
+Reusable policies, local verification and GitHub administration tools, with a deterministic prototype of
+the proposed AI Auditor. No LLM adapter or paid API is connected. The prototype inspects text patterns,
+metadata and sensitive PR paths; it never executes candidate code or issues an engineering certificate.
 
-```powershell
-python tools/ecosystem.py audit ../app-template
-python tools/ecosystem.py validate ../app-template
-python tools/secret_scan.py ../app-template
-python -m pytest
-```
+Use `python tools/ecosystem.py audit ../app-template`, metadata/workflow validation and secret_scan.py.
+The independent BASE policy reads PR blobs through GitHub's API, checks trusted reviewer pools and posts
+an exact-HEAD commit status. External PR tests use temporary hosted runners and no secrets.
 
-[Архитектура аудитора](docs/ai-auditor.md) · [Модель угроз](docs/threat-model.md)
-· [Режимы доступа и развёртывание](docs/deployment.md) · [Риски и ревью](docs/reviews.md)
-· [Безопасность Actions](docs/actions.md). Скрипт `scripts/deploy.py` по умолчанию строит план;
-применение требует действующей авторизации и уже созданной организации с точным именем freeCADelka.
+deploy.py defaults to an offline plan. Applying requires an owner account, reviewed publication manifest,
+the exact organization and an explicit time-limited Bootstrap exception. Production requires real different
+technical/engineering reviewers and removes the owner's main-branch bypass. Transfer tooling uses GitHub's
+official repository transfer and verifies identity, history, refs and redirects against a full Git backup.
 
-Минимальный набор: Ruff/Pytest, Bandit, detect-secrets без сетевой проверки, pip-audit,
-Dependabot, строгая схема и доверенный анализ PR. Смена стека требует адаптации;
-CodeQL/Semgrep/Trivy/Scorecard добавляются при обоснованной пользе и не включены для вида.
+Read docs/deployment.md, docs/threat-model.md and docs/ai-auditor.md for operational limits. In particular,
+the initial catalog admission registry remains empty until its independent verifier is implemented.
+[Contributing](CONTRIBUTING.en.md) · [Security policy](SECURITY.en.md). Apache-2.0.
