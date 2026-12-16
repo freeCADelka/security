@@ -1,0 +1,15 @@
+# Реальная учётная запись подтверждена GitHub connector. Членство/права проверяются при развёртывании.
+# Bootstrap: один владелец, независимого инженерного ревью пока нет.
+* @jatvardur28
+/.github/workflows/ @jatvardur28
+/.github/CODEOWNERS @jatvardur28
+/AGENTS.md @jatvardur28
+/scripts/ @jatvardur28
+/tools/ @jatvardur28
+/pyproject.toml @jatvardur28
+/requirements* @jatvardur28
+/app.yaml @jatvardur28
+/src/ @jatvardur28
+/standards/ @jatvardur28
+/docs/methodology.md @jatvardur28
+/registry/ @jatvardur28

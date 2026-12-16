@@ -1,0 +1,13 @@
+name: Ошибка
+description: Обезличенный воспроизводимый пример
+body:
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Версия, ОС, шаги, ожидаемый и фактический результат
+    validations:
+      required: true
+  - type: textarea
+    id: units
+    attributes:
+      label: Единицы, допущения и обезличенный пример

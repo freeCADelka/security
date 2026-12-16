@@ -1,0 +1,9 @@
+name: Инженерная обратная связь
+description: Методика, единицы, исходные данные, эталон, допуск и расхождение
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Методика, единицы, исходные данные, эталон, допуск и расхождение
+    validations:
+      required: true

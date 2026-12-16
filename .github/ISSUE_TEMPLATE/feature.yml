@@ -1,0 +1,9 @@
+name: Предложение функции
+description: Задача, ожидаемый результат и критерии приёмки
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Задача, ожидаемый результат и критерии приёмки
+    validations:
+      required: true

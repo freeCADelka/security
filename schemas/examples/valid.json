@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "example-app",
+  "name": "Проверка обозначений",
+  "description": "Локальная нормализация пробелов в обозначениях. Демонстрация разработки, без инженерных расчётов.",
+  "categories": [
+    "utilities",
+    "documentation"
+  ],
+  "type": "cli",
+  "status": "experimental",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "language": [
+    "python"
+  ],
+  "platforms": [
+    "windows",
+    "linux",
+    "macos"
+  ],
+  "risk_level": 1,
+  "maintainers": [],
+  "integrations": [],
+  "permissions": {
+    "network": false,
+    "filesystem_read": "none",
+    "filesystem_write": "none",
+    "external_processes": false,
+    "telemetry": false
+  },
+  "engineering": {
+    "standards": [],
+    "methodology": null,
+    "validation_status": "not_validated"
+  },
+  "ai": {
+    "assisted_development": true
+  },
+  "repository": null,
+  "documentation": null
+}

@@ -1,0 +1,19 @@
+name: Предложить проект
+description: Задача инженера или новое приложение
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Задача и целевой пользователь
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Входы, выходы, единицы, критерии приёмки и ограничения
+    validations:
+      required: true
+  - type: textarea
+    id: risk
+    attributes:
+      label: Категории, риск, разрешения и права на исходные данные
